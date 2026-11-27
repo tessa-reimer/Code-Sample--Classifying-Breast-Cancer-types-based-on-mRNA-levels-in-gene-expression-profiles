@@ -82,8 +82,8 @@ test_features<-test_cancer[, -1]
 test_response<-test_cancer[, 1]
 
 # Next, perform feature selection. ---------------------------------------------
-# Currently, we have more covariates than we do data points (which can be 
-# problematic), so we will use feature selection to select a subset of genes 
+# Currently, we have a very large number of covariates, so we will use feature 
+# selection to select a subset of genes 
 # that are most important and should be included in our classification model.
 # Use method ReliefF, since this tells us importance of feature independent of 
 # model (rather than for a specific model). This is important for us as we want 
